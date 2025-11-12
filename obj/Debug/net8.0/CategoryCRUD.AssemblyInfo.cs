@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CategoryCRUD")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+326c8ece92d8f742e8b42107bedb0ca32f8f1d7f")]
 [assembly: System.Reflection.AssemblyProductAttribute("CategoryCRUD")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CategoryCRUD")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
